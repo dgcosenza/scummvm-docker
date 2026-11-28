@@ -49,7 +49,7 @@ A hardened multi-arch **ScummVM** browser-accessible Web Desktop container built
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 374.4 MB, arm64: 908.4 MB` |
 | Last verified build (UTC) | `2026-11-28` |
-| GHCR mirror | `ghcr.io/dgcosenza/scummvm@sha256:426bd48ace01376344c348a8728332c3c3a996ab271f4247d3312ca1a2b10666` |
+| GHCR mirror | `ghcr.io/dgcosenza/scummvm@sha256:5fe44db53bd7d7f3029573f626d557fa78c3a4c683b10dc19c1763f7772d1693` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (48 upstream-unfixed) |
 <!-- versions:end -->
