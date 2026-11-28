@@ -1,0 +1,29 @@
+services:
+  scummvm:
+    image: dgcosenza/scummvm:latest
+    container_name: scummvm
+    restart: unless-stopped
+    shm_size: "1gb"
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:3000:3000"
+      - "127.0.0.1:3001:3001"
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: "Etc/UTC"
+      TITLE: "ScummVM"
+      CUSTOM_USER: "admin"
+      PASSWORD_FILE: "/run/secrets/scummvm_password"
+    secrets:
+      - scummvm_password
+    volumes:
+      - scummvm_config:/config
+      - scummvm_games:/games
+secrets:
+  scummvm_password:
+    file: ./secrets/scummvm_password.txt
+volumes:
+  scummvm_config:
+  scummvm_games:
