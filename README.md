@@ -48,11 +48,11 @@ A hardened multi-arch **ScummVM** browser-accessible Web Desktop container built
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 374.4 MB, arm64: 908.4 MB` |
-| Last verified build (UTC) | `2026-11-29` |
-| Published multi-arch digest | `dgcosenza/scummvm@sha256:8f03b9a32af181a522a4524de83d8db78a49b3e94b0e960cf470542c78fb9f0f` |
-| GHCR mirror | `ghcr.io/dgcosenza/scummvm@sha256:8f03b9a32af181a522a4524de83d8db78a49b3e94b0e960cf470542c78fb9f0f` |
+| Last verified build (UTC) | `2026-11-30` |
+| Published multi-arch digest | `dgcosenza/scummvm@sha256:bfec2e09105e44b5c167896e896b0d48b25f3bcdcbc73f52bfb9d396d16efc61` |
+| GHCR mirror | `ghcr.io/dgcosenza/scummvm@sha256:bfec2e09105e44b5c167896e896b0d48b25f3bcdcbc73f52bfb9d396d16efc61` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (48 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (47 upstream-unfixed) |
 <!-- versions:end -->
 
 ## Supported Tags
