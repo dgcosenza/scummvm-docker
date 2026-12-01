@@ -33,7 +33,7 @@ A hardened multi-arch **ScummVM** browser-accessible Web Desktop container built
 
 - **Docker Hub:** [`dgcosenza/scummvm`](https://hub.docker.com/r/dgcosenza/scummvm)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/scummvm`](https://github.com/dgcosenza/scummvm-docker/pkgs/container/scummvm) (identical signed multi-arch digest)
-- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/scummvm`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/scummvm`](https://gitlab.com/dgcosenza/containers/container_registry/13089880) (identical signed digest)
 - **Source Repository:** [`dgcosenza/scummvm-docker`](https://github.com/dgcosenza/scummvm-docker)
 
 ## Overview
@@ -58,6 +58,8 @@ A hardened multi-arch **ScummVM** browser-accessible Web Desktop container built
 <!-- versions:end -->
 
 ## Supported Tags
+
+Identical signed multi-arch digests are published to **Docker Hub** (`dgcosenza/scummvm`), **GHCR** (`ghcr.io/dgcosenza/scummvm`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/scummvm`).
 
 | Tag | Policy | Description |
 | --- | --- | --- |
@@ -158,6 +160,8 @@ cosign verify \
   --certificate-identity-regexp="^https://github\.com/dgcosenza/scummvm-docker/\.github/workflows/daily\.yml@refs/heads/main$" \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \
   ghcr.io/dgcosenza/scummvm:latest
+
+# Identical signed digests are also verifiable on Docker Hub (dgcosenza/scummvm:latest) and GitLab (registry.gitlab.com/dgcosenza/containers/scummvm:latest)
 
 gh attestation verify oci://ghcr.io/dgcosenza/scummvm:latest --owner dgcosenza
 ```
