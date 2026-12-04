@@ -48,11 +48,11 @@ A hardened multi-arch **ScummVM** browser-accessible Web Desktop container built
 | ScummVM | `2.9.0` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Uncompressed size (per arch) | `amd64: 374.4 MB, arm64: 908.4 MB` |
-| Last verified build (UTC) | `2026-12-03` |
-| Published multi-arch digest | `dgcosenza/scummvm@sha256:b7c453f9918316a41893c3e585c196521e28d715ae8a32aaa29d69c30dbe3d5c` |
-| GHCR mirror | `ghcr.io/dgcosenza/scummvm@sha256:b7c453f9918316a41893c3e585c196521e28d715ae8a32aaa29d69c30dbe3d5c` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/scummvm@sha256:b7c453f9918316a41893c3e585c196521e28d715ae8a32aaa29d69c30dbe3d5c` |
+| Uncompressed size (per arch) | `amd64: 377.4 MB, arm64: 916.5 MB` |
+| Last verified build (UTC) | `2026-12-04` |
+| Published multi-arch digest | `dgcosenza/scummvm@sha256:1e6cb66855007db5e837f500d33a7baf8baec15b0140efd8d1971811d76f8d5f` |
+| GHCR mirror | `ghcr.io/dgcosenza/scummvm@sha256:1e6cb66855007db5e837f500d33a7baf8baec15b0140efd8d1971811d76f8d5f` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/scummvm@sha256:1e6cb66855007db5e837f500d33a7baf8baec15b0140efd8d1971811d76f8d5f` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (48 upstream-unfixed) |
 <!-- versions:end -->
