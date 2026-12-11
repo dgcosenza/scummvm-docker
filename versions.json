@@ -11,7 +11,7 @@
     "linux/arm64"
   ],
   "sizes_mb": {
-    "amd64": "383.3",
+    "amd64": "383.4",
     "arm64": "942.7"
   },
   "signed": true,
@@ -23,10 +23,10 @@
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
-  "build_date": "2026-12-10",
-  "built_at_utc": "2026-12-10T21:22:05Z",
-  "image_digest": "dgcosenza/scummvm@sha256:6f2bb1d104f89b6d992caeb7d398ed836d701a8ad200e240c79d75a80e1687b3",
-  "ghcr_digest": "ghcr.io/dgcosenza/scummvm@sha256:6f2bb1d104f89b6d992caeb7d398ed836d701a8ad200e240c79d75a80e1687b3",
+  "build_date": "2026-12-11",
+  "built_at_utc": "2026-12-11T22:25:36Z",
+  "image_digest": "dgcosenza/scummvm@sha256:409f23ebd1cf63be4f8ce9c5f2e17d2d5dd3507df8e822530cd0b66bf736346f",
+  "ghcr_digest": "ghcr.io/dgcosenza/scummvm@sha256:409f23ebd1cf63be4f8ce9c5f2e17d2d5dd3507df8e822530cd0b66bf736346f",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2022-4055",
