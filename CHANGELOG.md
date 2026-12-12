@@ -5,6 +5,17 @@ Maintainer: **Daniel G. Cosenza from FNX Labs**.
 
 <!-- changelog:auto -->
 
+## [2.9.0] — 2026-12-12
+
+### Automated Daily Build
+- Verified components: ScummVM `2.9.0`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
+- CVEs resolved since previous scan: `CVE-2026-115791`.
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/scummvm@sha256:bc37c7d29bf77e69558bcfaf407b0d71b5a900dfda4dc2c2625cc74f281f7737` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [2.9.0] — 2026-12-11
 
 ### Automated Daily Build
