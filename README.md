@@ -50,9 +50,9 @@ A hardened multi-arch **ScummVM** browser-accessible Web Desktop container built
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 383.4 MB, arm64: 942.7 MB` |
 | Last verified build (UTC) | `2026-12-13` |
-| Published multi-arch digest | `dgcosenza/scummvm@sha256:a94a904e8700f7618a804a89702f4f0ba4a27fb49c3ba2217fae0fdd5ccf9b3f` |
-| GHCR mirror | `ghcr.io/dgcosenza/scummvm@sha256:a94a904e8700f7618a804a89702f4f0ba4a27fb49c3ba2217fae0fdd5ccf9b3f` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/scummvm@sha256:a94a904e8700f7618a804a89702f4f0ba4a27fb49c3ba2217fae0fdd5ccf9b3f` |
+| Published multi-arch digest | `dgcosenza/scummvm@sha256:176e58639b52cc01f866f27017b5af52b1ff7983b1bb886bfa36a95bf12fca1c` |
+| GHCR mirror | `ghcr.io/dgcosenza/scummvm@sha256:176e58639b52cc01f866f27017b5af52b1ff7983b1bb886bfa36a95bf12fca1c` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/scummvm@sha256:176e58639b52cc01f866f27017b5af52b1ff7983b1bb886bfa36a95bf12fca1c` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (46 upstream-unfixed) |
 <!-- versions:end -->
