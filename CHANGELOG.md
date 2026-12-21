@@ -10,11 +10,9 @@ Maintainer: **Daniel G. Cosenza from FNX Labs**.
 ### Automated Daily Build
 - Verified components: ScummVM `2.9.0`, Base OS `Debian 13.8 (trixie-slim)`.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
-- Upstream changes:
-  - Refreshed debian:trixie-slim base image digest.
+- Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
 - Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (51 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/scummvm@sha256:488ff511b08b5e7dbb281ec4a4c019433d10381295d9523e144b0ef10a16c9db` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/scummvm@sha256:b83e8f9c0f05927b4ea4fc978818e17d59c4f1d9f9c3ee6ae26b36e333746284` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ---
 
 ## [2.9.0] — 2026-12-20
